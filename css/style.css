@@ -516,3 +516,97 @@ h3 {
         text-align: center;
     }
 }
+
+
+/* M10 - FORMS */
+
+/* Style General untuk Forms */
+.form-card{
+    max-width: 640px;
+    /* lebar form maksimum 640px */
+    margin: 0 auto;
+    /* tengah halaman */
+}
+
+/* Fieldset dan legend*/
+fieldset{
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    background-color: #1e293b;
+}
+
+legend{
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f1f5f9;
+    padding: 0 8px;
+    /* ruang kiri kanan legend */
+}
+
+/* Form Group */
+/* Satu kelompok label + input. Margin-bottom jarak antar field */
+
+.form-group{
+    margin-bottom: 16px;
+}
+
+.form-group label{
+    display: block;
+    /* label jadi 1 baris penus */
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+    /* jarak label ke input */
+}
+
+/* Semua field lebar semua 100%, padding warna gelap dan border tipis */
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width: 100%;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    font-family: inherit;
+    /* ikut font body */
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+
+/* Form Row (2 columns) */
+.form-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+/* Tombol */
+.form-actions{
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.form-actions .btn{
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.form-actions .btn-outline{
+    border: 2px solid  #334155;
+    background: none;
+}
+
+/* saat di klik (focus) border color warna biru gelap */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border: 2px solid #2563eb;
+}
